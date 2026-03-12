@@ -1,0 +1,7 @@
+{
+  "name": "RESUMETRIX",
+  "description": "",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
